@@ -6,10 +6,10 @@
 
 到 [Releases](../../releases/latest) 页面下载 `pcr_toolbox_<版本>.exe`（数据固定保存在 `%LOCALAPPDATA%\PCR碎片核对\data`，和 exe 放在哪个文件夹无关；换版本直接覆盖 exe 即可，数据保留）。
 
-当前最新：**v3.6.6**
+当前最新：**v3.6.7**
 
 - 直接下载（固定地址，始终指向最新版）：
-  https://github.com/soyo-hash1/pcr-toolbox/releases/latest/download/pcr_toolbox_3.6.6.exe
+  https://github.com/soyo-hash1/pcr-toolbox/releases/latest/download/pcr_toolbox_3.6.7.exe
 - 详细说明：仓库里的 [`使用说明.md`](使用说明.md)
 
 ## 自动更新（设置 → 更新 → 更新源）
@@ -47,6 +47,7 @@ https://github.com/soyo-hash1/pcr-toolbox/releases/latest/download/update.json
 
 ## 版本
 
+- **v3.6.7**（2026-12-24）：修复 MuMu 等多虚拟屏模拟器「Multiple displays were found」警告污染 PNG 导致的截图失败，自动跳过前置警告并支持显式指定 display id 兜底
 - **v3.6.6**（2026-12-24）：修复已停在记忆碎片页、页签与徽标都正常却因只检出 1 条网格线而报「没有检测到页面」；错误提示、诊断短码与诊断摘要直接带上「行中心 centers」
 - **v3.6.5**（2026-12-24）：诊断码改为私信友好短码 `PCRD2.`（一般 200~300 字符，解决私信发不出去的问题）；新增「复制完整码」（`PCRD1.`）入口，解析同时兼容新旧两种码
 - **v3.6.4**（2026-12-24）：修复一键扫描「不停回到列表顶部 / 卡在回顶」（回顶等列表滚稳再比较，并识别回弹 / 循环回跳，不再一路滑满 80 次）；新增扫描进度自动暂存与一键恢复（每翻完一页暂存，中途报错 / 画面离开 / 取消时可点「恢复进度」保存已扫到的部分）
