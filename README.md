@@ -4,12 +4,12 @@
 
 ## 下载最新版
 
-到 [Releases](../../releases/latest) 页面下载 `pcr_toolbox_<版本>.exe`（数据都在 exe 同目录的 `data\` 文件夹，换版本直接覆盖 exe 即可，数据保留）。
+到 [Releases](../../releases/latest) 页面下载 `pcr_toolbox_<版本>.exe`（数据固定保存在 `%LOCALAPPDATA%\PCR碎片核对\data`，和 exe 放在哪个文件夹无关；换版本直接覆盖 exe 即可，数据保留）。
 
-当前最新：**v3.6**
+当前最新：**v3.6.1**
 
 - 直接下载（固定地址，始终指向最新版）：
-  https://github.com/soyo-hash1/pcr-toolbox/releases/latest/download/pcr_toolbox_3.6.exe
+  https://github.com/soyo-hash1/pcr-toolbox/releases/latest/download/pcr_toolbox_3.6.1.exe
 - 详细说明：仓库里的 [`使用说明.md`](使用说明.md)
 
 ## 自动更新（设置 → 更新 → 更新源）
@@ -47,6 +47,7 @@ https://github.com/soyo-hash1/pcr-toolbox/releases/latest/download/update.json
 
 ## 版本
 
+- **v3.6.1**（2026-12-24）：修复扫描到最后一个碎片后列表又滑回已扫过的碎片、反复循环停不下来的问题 + 扫描 / 检测进行中新增「结束并保存」（随时提前结束并保留已扫到的碎片）与「反馈」（随时复制诊断码）；诊断码补上扫描进度；数据固定保存、诊断码沿用 v3.6
 - **v3.6**（2026-12-24）：新增「诊断码」（失败提示条 / 设置 → 诊断与日志 一键复制纯文字发给作者，作者用「解析诊断码」还原原因，不用传文件）+ 扫描/专武 2 检测更稳（入口首帧与切角色补截最多约 2.4 秒，不再误报没检测到页面 / 中途停止）+ 图文使用说明页
 - v3.5.5：扫描翻转补截容错、旧检测结果兼容、诊断与日志（导出诊断包 zip / 复制诊断信息 / 打开日志文件夹）、使用说明图文页
 - v3.5：手动补充 / 调整数量、背景装饰、更新说明弹窗小框、扫描到底自动停止与健壮性增强
