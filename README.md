@@ -6,10 +6,10 @@
 
 到 [Releases](../../releases/latest) 页面下载 `pcr_toolbox_<版本>.exe`（数据都在 exe 同目录的 `data\` 文件夹，换版本直接覆盖 exe 即可，数据保留）。
 
-当前最新：**v3.7.6**
+当前最新：**v3.7.7**
 
 - 直接下载（固定地址，始终指向最新版）：
-  https://github.com/soyo-hash1/pcr-toolbox/releases/latest/download/pcr_toolbox_3.7.6.exe
+  https://github.com/soyo-hash1/pcr-toolbox/releases/latest/download/pcr_toolbox_3.7.7.exe
 - 详细说明：仓库里的 [`使用说明.md`](使用说明.md)
 
 ## 自动更新（设置 → 更新 → 更新源）
@@ -52,6 +52,7 @@ https://github.com/soyo-hash1/pcr-toolbox/releases/latest/download/update.json
 
 ## 版本
 
+- **v3.7.7**（2026-12-25）：窗口置顶一键图钉（应用右上角点一下置顶 / 再点取消，与设置开关联动）
 - **v3.7.6**（2026-12-25）：遮挡识别放宽（列表被盖住只露 1~3 条网格边也按遮挡处理，直接提示遮挡原因并给约 8.5 秒宽限自动续扫，不再误报「画面已离开」）
 - **v3.7.5**（2026-12-25）：收藏作业 × 待补清单联动（作业进度 + 待补角色直达 + 作业用到筛选）+ 窗口置顶开关（默认关）+ 扫描结果变化提示（新达标 / 疑似少扫 + 看名单）+ 一键复制缺口清单（总清单 / 单角色 / 单作业）
 - **v3.7.4**（2026-12-25）：全局搜索（可开关 Ctrl+K，默认关）+ 贴图预览 / 中断截图全屏放大 + 总览设备画面缩略图 + 扫描前一键自检
