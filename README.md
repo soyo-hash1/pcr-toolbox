@@ -6,10 +6,10 @@
 
 到 [Releases](../../releases/latest) 页面下载 `pcr_toolbox_<版本>.exe`（数据都在 exe 同目录的 `data\` 文件夹，换版本直接覆盖 exe 即可，数据保留）。
 
-当前最新：**v3.7.9**
+当前最新：**v3.7.10**
 
 - 直接下载（固定地址，始终指向最新版）：
-  https://github.com/soyo-hash1/pcr-toolbox/releases/latest/download/pcr_toolbox_3.7.9.exe
+  https://github.com/soyo-hash1/pcr-toolbox/releases/latest/download/pcr_toolbox_3.7.10.exe
 - 详细说明：仓库里的 [`使用说明.md`](使用说明.md)
 
 ## 自动更新（设置 → 更新 → 更新源）
@@ -53,6 +53,7 @@ https://github.com/soyo-hash1/pcr-toolbox/releases/latest/download/update.json
 
 ## 版本
 
+- **v3.7.10**（2026-12-26）：修复「检测专武 2」命中自定义绑定的专武标题模板（u1）时报 int() 错中断 + 扫描翻页后列表卡住（页签/徽标在但读不到网格线）自动轻滑恢复、不再直接中断 + 中断提示区分弹窗遮挡与列表卡住并提示可恢复暂存
 - **v3.7.9**（2026-12-26）：标题栏图钉置顶（最小化按钮左边）+ 抄作业贴图独立悬浮窗（单独置顶 / 拖动缩放 / 平移）+ 去掉启动时 Edge「登录并同步」弹窗
 - **v3.7.8**（2026-12-25）：不完整扫描合并保存（提前结束 / 未扫完不再清零未扫到的角色数量）
 - **v3.7.6**（2026-12-25）：遮挡识别放宽（列表被盖住只露 1~3 条网格边也按遮挡处理，直接提示遮挡原因并给约 8.5 秒宽限自动续扫，不再误报「画面已离开」）
